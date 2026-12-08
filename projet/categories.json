@@ -1,0 +1,12 @@
+[
+  {"touche": "1", "nom": "Demande de fonctionnalité", "aide": "il veut quelque chose en plus dans le mod"},
+  {"touche": "2", "nom": "Compatibilité / version", "aide": "Bedrock, Java, Fabric, NeoForge, version de Minecraft, autre mod"},
+  {"touche": "3", "nom": "Nom du mod / où l'avoir", "aide": "« mod name? », lien, Modrinth, date de sortie"},
+  {"touche": "4", "nom": "Question technique", "aide": "comment c'est fait, comment ça marche"},
+  {"touche": "5", "nom": "Mème / référence", "aide": "Knack, Transformers, Galvatron, JoJo…"},
+  {"touche": "6", "nom": "Débat IA", "aide": "Claude, vibe coding, « fait par une IA »"},
+  {"touche": "7", "nom": "Compliment / réaction", "aide": "cool, peak, wow"},
+  {"touche": "8", "nom": "Critique / négatif", "aide": "hors débat IA"},
+  {"touche": "9", "nom": "Autre", "aide": "rien de ce qui précède"},
+  {"touche": "0", "nom": "Ambigu / illisible", "aide": "impossible à classer, autre langue incomprise"}
+]

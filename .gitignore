@@ -1,0 +1,6 @@
+.DS_Store
+.claude/
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+data/
