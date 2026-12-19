@@ -89,7 +89,6 @@ proches donnent un vecteur lent à calculer, la même cause qui le rend instable
 |---|---|
 | `projet.ipynb` | **le rendu** : toutes les analyses, figures et interprétations, dans l'ordre logique |
 | `JOURNAL.md` | l'histoire du projet dans l'ordre chronologique : décisions, impasses, erreurs corrigées |
-| `ROADMAP.md` | la feuille de route, avec les notions du module et la conformité aux consignes |
 | `corpus.py` | commentaires → matrice commentaires × mots ; export des données publiques |
 | `analyses.py` | test du bruit, stabilité, plus proche centroïde, doublons, kappa de Cohen |
 | `svd_maison.py` | SVD tronquée par puissance itérée (déflation, itération de sous-espace) |

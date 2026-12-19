@@ -5,7 +5,7 @@ Rendu du module *Modélisations mathématiques*. Le dépôt contient deux partie
 | Dossier | Contenu |
 |---|---|
 | [`tp/`](tp/) | Solutions des TP, un notebook par TP, exécuté avec ses sorties |
-| [`projet/`](projet/) | Projet personnel, voir [`projet/README.md`](projet/README.md), [`ROADMAP.md`](projet/ROADMAP.md) et [`JOURNAL.md`](projet/JOURNAL.md) |
+| [`projet/`](projet/) | Projet personnel, voir [`projet/README.md`](projet/README.md) et [`JOURNAL.md`](projet/JOURNAL.md) |
 
 ## Les TP
 
