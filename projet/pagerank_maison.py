@@ -1,4 +1,4 @@
-"""Phase 5b — PageRank sur le graphe des mots, écrit à la main (TP2) et comparé à networkx.
+"""Phase 5b — PageRank sur le graphe des mots, réimplémenté sans bibliothèque (TP2) et comparé à networkx.
 
 Graphe : un nœud par mot du vocabulaire ; une arête pondérée entre deux mots = nombre de commentaires
 où ils apparaissent ensemble. Marche aléatoire : depuis un mot, on passe à un mot voisin avec une

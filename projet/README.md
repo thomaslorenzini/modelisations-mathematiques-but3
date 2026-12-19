@@ -26,8 +26,8 @@ sont fiables :
 - **choix du rang de la troncature** : énergie, stabilité entre deux moitiés, accord avec mon propre
   étiquetage de 200 commentaires ;
 - **conditionnement** : pourquoi les thèmes dont les valeurs singulières sont proches sont instables ;
-- **puissance itérée** (déflation et itération de sous-espace) écrite à la main, comparée à numpy et scipy ;
-- **PageRank** sur le graphe des mots, écrit à la main, comparé à networkx et à la simple fréquence ;
+- **puissance itérée** (déflation et itération de sous-espace) réimplémentée sans bibliothèque, comparée à numpy et scipy ;
+- **PageRank** sur le graphe des mots, réimplémenté sans bibliothèque, comparé à networkx et à la simple fréquence ;
 - généralisation aux commentaires de 4 autres vidéos.
 
 ## Comment le lancer
@@ -55,7 +55,7 @@ contient **aucun texte, pseudo ni identifiant de commentaire** : seulement la ma
 | 4b. Et un simple comptage ? | `figures/4b_comptage_contre_svd.png` | le comptage ne distingue pas les données du bruit (fréquences identiques après mélange) ; pour classer, il fait mieux que la SVD (58 % contre 47 %) : la SVD trouve et valide les sujets, elle ne classe pas |
 | 5. Doublons | `figures/5_doublons.png` | 37 % de doublons ; les thèmes stables sont faits de répétitions ; les likes mesurent la viralité |
 | 6. Taille critique | `figures/6_seuil_detection.png` | ~100 commentaires pour voir 2 thèmes, ~250 pour 3 ; le modèle théorique colle pour 3 thèmes sur 4 |
-| 7a. SVD à la main | `figures/7_puissance_iteree.png` | précision 10⁻¹⁵ ; itérations mesurées ≈ prévues par σ_{i+1}/σ_i |
+| 7a. SVD réimplémentée | `figures/7_puissance_iteree.png` | précision 10⁻¹⁵ ; itérations mesurées ≈ prévues par σ_{i+1}/σ_i |
 | 7b. PageRank | `figures/8_pagerank.png` | PageRank ≈ degré (graphe non orienté) ; il favorise les commentaires longs ; autour des demandes : *available, modrinth, download* |
 | 8. Autres vidéos | `figures/9_autres_videos.png` | « mod name » et « Bedrock » reviennent sur les 5 vidéos ; Knack et Galvatron sont propres à une seule |
 
@@ -79,7 +79,7 @@ effets de contexte.
 
 ![Itérations de la puissance itérée, mesurées contre prévues](figures/7_puissance_iteree.png)
 
-**Ma SVD écrite à la main (puissance itérée avec déflation) retrouve numpy à 10⁻¹⁵ près**, et le nombre
+**La SVD réimplémentée sans bibliothèque (puissance itérée avec déflation) retrouve numpy à 10⁻¹⁵ près**, et le nombre
 d'itérations de chaque composante suit la théorie, ln(tol) / 2 ln(σ_{i+1}/σ_i) : deux valeurs singulières
 proches donnent un vecteur lent à calculer, la même cause qui le rend instable (conditionnement).
 
@@ -113,7 +113,7 @@ Ce projet a été réalisé avec l'assistant Claude (Claude Code, modèle Claude
 de travail : il écrivait et exécutait le code et proposait une première rédaction ; je relisais ses
 productions, je prenais les décisions et je vérifiais les résultats.
 
-- **Ce que Claude a produit** : le code (collecte, outil d'étiquetage, analyses, SVD et PageRank à la main,
+- **Ce que Claude a produit** : le code (collecte, outil d'étiquetage, analyses, SVD et PageRank réimplémentés sans bibliothèque,
   notebook), les calculs, une première rédaction des interprétations et de la conclusion (à partir de mes
   réponses sur le mod et sur ce que je compte faire), une proposition de catégories d'étiquetage. Il a aussi
   étiqueté les 200 commentaires à l'aveugle, pour comparer son jugement au mien (partie 3) ; ces étiquettes

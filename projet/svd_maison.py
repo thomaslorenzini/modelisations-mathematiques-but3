@@ -1,4 +1,4 @@
-"""Phase 5a — SVD tronquée écrite à la main, à comparer à numpy et scipy.
+"""Phase 5a — SVD tronquée réimplémentée sans bibliothèque (puissance itérée), à comparer à numpy et scipy.
 
 Deux méthodes, toutes deux construites sur la puissance itérée du TP1 (étape 6) :
 

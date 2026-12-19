@@ -31,7 +31,7 @@ Chaque exercice comporte le code, sa sortie et une réponse rédigée. Les essai
 **Que me demandent vraiment mes abonnés ?** J'ai développé un mod Minecraft présenté dans des vidéos TikTok
 qui ont dépassé le million de vues : des milliers de commentaires, impossibles à tous lire. Le projet fait
 la SVD des commentaires de la vidéo la plus commentée : thèmes,
-rang effectif face au bruit, choix du rang, conditionnement, puissance itérée et PageRank écrits à la main,
+rang effectif face au bruit, choix du rang, conditionnement, puissance itérée et PageRank réimplémentés sans bibliothèque,
 comparés aux bibliothèques et confrontés à mon propre étiquetage. Tout est dans
 [`projet/projet.ipynb`](projet/projet.ipynb) ; présentation, lancement et résultats attendus dans
 [`projet/README.md`](projet/README.md).
