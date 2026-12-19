@@ -88,7 +88,6 @@ proches donnent un vecteur lent à calculer, la même cause qui le rend instable
 | fichier | rôle |
 |---|---|
 | `projet.ipynb` | **le rendu** : toutes les analyses, figures et interprétations, dans l'ordre logique |
-| `JOURNAL.md` | l'histoire du projet dans l'ordre chronologique : décisions, impasses, erreurs corrigées |
 | `corpus.py` | commentaires → matrice commentaires × mots ; export des données publiques |
 | `analyses.py` | test du bruit, stabilité, plus proche centroïde, doublons, kappa de Cohen |
 | `svd_maison.py` | SVD tronquée par puissance itérée (déflation, itération de sous-espace) |
@@ -129,6 +128,3 @@ productions, je prenais les décisions et je vérifiais les résultats.
   - j'ai relancé `projet.ipynb` moi-même et retrouvé les mêmes chiffres ;
   - j'ai repéré l'erreur de la première transcription des étiquettes de Claude (catégories décalées,
     « What's the mod name » classé « Ambigu »), corrigée avant toute comparaison.
-
-Le JOURNAL signale, étape par étape, ce qui a été décidé par moi et ce qui a été proposé par Claude, ainsi
-que les erreurs repérées et corrigées en cours de route.

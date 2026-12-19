@@ -5,7 +5,7 @@ Rendu du module *Modélisations mathématiques*. Le dépôt contient deux partie
 | Dossier | Contenu |
 |---|---|
 | [`tp/`](tp/) | Solutions des TP, un notebook par TP, exécuté avec ses sorties |
-| [`projet/`](projet/) | Projet personnel, voir [`projet/README.md`](projet/README.md) et [`JOURNAL.md`](projet/JOURNAL.md) |
+| [`projet/`](projet/) | Projet personnel, voir [`projet/README.md`](projet/README.md) |
 
 ## Les TP
 
@@ -54,5 +54,5 @@ ne me paraissait pas juste.
 - **TP1, TP2 et TP3** : réalisés avec Claude à partir des énoncés (code, exécution, première rédaction des
   réponses), relus par moi.
 - **Projet** : le partage des rôles est détaillé dans
-  [`projet/README.md`](projet/README.md#usage-de-lintelligence-artificielle), et étape par étape dans le JOURNAL.
+  [`projet/README.md`](projet/README.md#usage-de-lintelligence-artificielle).
 - **Ce que j'ai vérifié moi-même** : voir la même section de [`projet/README.md`](projet/README.md#usage-de-lintelligence-artificielle).

@@ -7,7 +7,7 @@ Deux sources possibles, mêmes résultats :
   identifiant de vidéo (les vidéos y sont nommées video_2 … video_5).
   Elle est produite par `python corpus.py --exporter` et suffit à relancer toutes les analyses.
 
-Choix de prétraitement (justifiés dans JOURNAL.md) :
+Choix de prétraitement (justifiés dans projet.ipynb) :
 - commentaires de premier niveau de la vidéo principale, hors mes propres réponses ;
 - mots = suites de lettres a–z de plus de 2 lettres, hors mots vides anglais ;
 - vocabulaire = mots présents dans au moins 5 commentaires ;
