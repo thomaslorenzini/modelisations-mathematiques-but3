@@ -56,7 +56,7 @@ contient **aucun texte, pseudo ni identifiant de commentaire** : seulement la ma
 | 5. Doublons | `figures/5_doublons.png` | 37 % de doublons ; les thèmes stables sont faits de répétitions ; les likes mesurent la viralité |
 | 6. Taille critique | `figures/6_seuil_detection.png` | ~100 commentaires pour voir 2 thèmes, ~250 pour 3 ; le modèle théorique colle pour 3 thèmes sur 4 |
 | 7a. SVD réimplémentée | `figures/7_puissance_iteree.png` | précision 10⁻¹⁵ ; itérations mesurées ≈ prévues par σ_{i+1}/σ_i |
-| 7b. PageRank | `figures/8_pagerank.png` | PageRank ≈ degré (graphe non orienté) ; il favorise les commentaires longs ; autour des demandes : *available, modrinth, download* |
+| 7b. PageRank | `figures/8_pagerank.png` | PageRank ≈ degré (graphe non orienté) ; il favorise les commentaires longs ; autour des demandes : *available, modrinth, curseforge* ; changer le vecteur de personnalisation (demandes, compliments, débat IA) change les mots associés, pas l'ordre global ; les compliments font ressortir *hide and seek / prop hunt* |
 | 8. Autres vidéos | `figures/9_autres_videos.png` | « mod name » et « Bedrock » reviennent sur les 5 vidéos ; Knack et Galvatron sont propres à une seule |
 
 **Résultat principal.** Trois sujets dominent au-dessus du bruit (un mème, « c'est quoi le nom du mod ? »,
